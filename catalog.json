@@ -187,7 +187,11 @@
           "platform": "GameCube",
           "regions": [
             "France (PAL)",
+            "Germany (PAL)",
+            "Italy (PAL)",
             "Japan",
+            "Spain (PAL)",
+            "United Kingdom (PAL)",
             "USA"
           ],
           "state": "playable",
@@ -199,7 +203,7 @@
           "regions": [
             "Japan"
           ],
-          "state": "planned",
+          "state": "in-progress",
           "release_year": 2004
         },
         {
