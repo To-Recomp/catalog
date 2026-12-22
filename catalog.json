@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-22T12:00:00Z",
+  "generated": "2026-12-22T15:30:37Z",
   "games": [
     {
       "id": "top",
@@ -13,7 +13,8 @@
           "regions": [
             "Japan"
           ],
-          "state": "in-progress",
+          "state": "playable",
+          "maturity": "alpha",
           "release_year": 1995
         },
         {
@@ -21,7 +22,8 @@
           "regions": [
             "Japan"
           ],
-          "state": "in-progress",
+          "state": "playable",
+          "maturity": "alpha",
           "release_year": 1998
         },
         {
@@ -31,7 +33,8 @@
             "USA",
             "Europe"
           ],
-          "state": "in-progress",
+          "state": "playable",
+          "maturity": "alpha",
           "release_year": 2003
         },
         {
@@ -39,7 +42,8 @@
           "regions": [
             "Japan"
           ],
-          "state": "in-progress",
+          "state": "playable",
+          "maturity": "alpha",
           "release_year": 2006
         }
       ]
