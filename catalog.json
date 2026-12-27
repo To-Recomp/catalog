@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-22T17:56:20Z",
+  "generated": "2026-12-27T12:00:00Z",
   "games": [
     {
       "id": "top",
@@ -85,7 +85,7 @@
             "Japan",
             "USA"
           ],
-          "state": "planned",
+          "state": "in-progress",
           "release_year": 2000
         },
         {
@@ -94,7 +94,7 @@
             "Japan",
             "Europe"
           ],
-          "state": "planned",
+          "state": "in-progress",
           "release_year": 2005
         },
         {
@@ -112,7 +112,7 @@
             "USA",
             "Europe"
           ],
-          "state": "planned",
+          "state": "in-progress",
           "release_year": 2026
         },
         {
@@ -217,7 +217,7 @@
             "USA",
             "Europe"
           ],
-          "state": "planned",
+          "state": "in-progress",
           "release_year": 2013
         },
         {
@@ -235,7 +235,7 @@
             "USA",
             "Europe"
           ],
-          "state": "planned",
+          "state": "in-progress",
           "release_year": 2023
         },
         {
@@ -329,6 +329,33 @@
       ]
     },
     {
+      "id": "tosdnw",
+      "name": "Tales of Symphonia: Dawn of the New World",
+      "japan_release_year": 2008,
+      "repository": "To-Recomp/tosdnw-recomp",
+      "platforms": [
+        {
+          "platform": "Wii",
+          "regions": [
+            "Japan",
+            "USA",
+            "Europe"
+          ],
+          "state": "in-progress",
+          "release_year": 2008
+        },
+        {
+          "platform": "PlayStation 3",
+          "regions": [
+            "USA",
+            "Europe"
+          ],
+          "state": "planned",
+          "release_year": 2013
+        }
+      ]
+    },
+    {
       "id": "tov",
       "name": "Tales of Vesperia",
       "japan_release_year": 2008,
@@ -341,7 +368,7 @@
             "USA",
             "Europe"
           ],
-          "state": "planned",
+          "state": "in-progress",
           "release_year": 2008
         },
         {
