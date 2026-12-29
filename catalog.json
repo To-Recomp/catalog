@@ -364,11 +364,10 @@
         {
           "platform": "Xbox 360",
           "regions": [
-            "Japan",
-            "USA",
-            "Europe"
+            "Japan"
           ],
-          "state": "in-progress",
+          "state": "playable",
+          "maturity": "alpha",
           "release_year": 2008
         },
         {
